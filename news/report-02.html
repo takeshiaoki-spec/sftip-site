@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q2R2PJTXJ9"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-Q2R2PJTXJ9');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>未来と今のあいだにある「壁」を見つけにいく——SFTiP第2回開催レポート｜SFTiP</title>
+<meta name="description" content="2026年11月26日、SINIC未来技術実装プログラム（SFTiP）の第2回を開催。テーマは「タックルする課題の設定」。ICMで構造の壁を見極め、SPINで顧客に会いに行く——課題をシャープにする回となりました。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@700;900&family=Archivo:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#1e64ae;
+  --cyan:#1e9ad6;
+  --green:#3aa64d;
+  --navy:#1a2a4a;
+  --ink:#22334d;
+  --paper:#ffffff;
+  --mist:#f3f7fb;
+  --sand:#fdfbf5;
+  --radius:22px;
+  --shadow:0 12px 34px rgba(11,58,94,.10);
+  --font-head:'Zen Kaku Gothic New','Noto Sans JP',sans-serif;
+  --font-body:'Noto Sans JP',sans-serif;
+  --font-en:'Archivo','Noto Sans JP',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:var(--font-body);color:var(--ink);background:var(--paper);line-height:1.9;font-size:16px;-webkit-font-smoothing:antialiased;}
+img{max-width:100%;display:block;}
+a{color:var(--blue);}
+
+/* header */
+.site-head{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid #e4ecf4;}
+.site-head .inner{max-width:1080px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;}
+.brand{font-family:var(--font-en);font-weight:800;font-size:22px;letter-spacing:.04em;color:var(--navy);text-decoration:none;display:flex;align-items:baseline;gap:10px;}
+.brand small{font-family:var(--font-body);font-weight:500;font-size:11px;color:#5b7390;letter-spacing:.02em;}
+.back-link{font-size:13px;font-weight:700;color:var(--blue);text-decoration:none;border:1.5px solid #cfe0ef;border-radius:999px;padding:8px 18px;transition:.2s;}
+.back-link:hover{background:var(--mist);}
+
+/* article */
+.article{max-width:860px;margin:0 auto;padding:56px 24px 40px;}
+.a-meta{display:flex;align-items:center;gap:12px;margin-bottom:18px;}
+.a-date{font-family:var(--font-en);font-weight:700;font-size:14px;color:#5b7390;letter-spacing:.05em;}
+.a-tag{font-size:12px;font-weight:700;color:#fff;background:linear-gradient(90deg,var(--blue),var(--green));border-radius:999px;padding:4px 14px;}
+h1{font-family:var(--font-head);font-weight:900;font-size:clamp(24px,4vw,34px);line-height:1.5;color:var(--navy);margin-bottom:10px;}
+.a-sub{font-size:15px;font-weight:700;color:#5b7390;margin-bottom:28px;}
+.a-hero{border-radius:var(--radius);box-shadow:var(--shadow);margin:0 0 40px;overflow:hidden;}
+.a-hero img{width:100%;}
+.article p{margin:0 0 1.4em;}
+.article ul{margin:0 0 1.4em;padding-left:1.5em;}
+.article li{margin-bottom:.55em;}
+.article h2{font-family:var(--font-head);font-weight:900;font-size:clamp(19px,2.6vw,24px);line-height:1.6;color:var(--navy);margin:52px 0 18px;padding-left:16px;border-left:5px solid;border-image:linear-gradient(180deg,var(--cyan),var(--green)) 1;}
+.article h3{font-family:var(--font-head);font-weight:700;font-size:17px;color:var(--blue);margin:36px 0 12px;}
+.a-img{border-radius:var(--radius);box-shadow:var(--shadow);margin:28px 0 36px;overflow:hidden;}
+.a-img img{width:100%;}
+.a-img.is-diagram{background:#fff;border:1px solid #e4ecf4;padding:18px;}
+.a-quote{background:var(--mist);border-left:5px solid var(--cyan);border-radius:0 14px 14px 0;padding:18px 22px;margin:26px 0;font-weight:700;color:var(--navy);}
+.a-note{background:var(--sand);border:1px solid #efe8d5;border-radius:14px;padding:20px 24px;margin:44px 0 0;font-size:14px;line-height:2;}
+.a-note b{color:var(--navy);}
+
+/* cta */
+.a-cta{max-width:860px;margin:30px auto 70px;padding:0 24px;text-align:center;}
+.a-cta a{display:inline-block;font-weight:700;color:#fff;background:linear-gradient(90deg,var(--blue),var(--green));border-radius:999px;padding:14px 38px;text-decoration:none;box-shadow:var(--shadow);transition:.2s;}
+.a-cta a:hover{opacity:.9;transform:translateY(-2px);}
+
+/* footer */
+footer{background:var(--navy);color:#b9c9dd;text-align:center;padding:34px 24px;font-size:13px;}
+footer a{color:#cfe3f5;}
+@media (max-width:700px){
+  .article{padding-top:36px;}
+  .brand small{display:none;}
+}
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="inner">
+    <a class="brand" href="../">SFTiP <small>SINIC未来技術実装プログラム</small></a>
+    <a class="back-link" href="../#news">← サイトトップへ</a>
+  </div>
+</header>
+
+<main class="article">
+  <div class="a-meta"><span class="a-date">2026.12.04</span><span class="a-tag">開催レポート</span></div>
+  <h1>未来と今のあいだにある「壁」を見つけにいく</h1>
+  <p class="a-sub">——SFTiP第2回開催レポート——</p>
+
+  <figure class="a-hero"><img src="../img/news/2-1.jpg" alt="SFTiP第2回の会場の様子"></figure>
+
+  <p>2026年11月26日、「SINIC未来技術実装プログラム（SFTiP）」の第2回が開催されました。今回のテーマは「タックルする課題の設定」です。</p>
+  <p>第1回では、SINIC理論を手がかりに未来の社会を描き、未来と今をつなぐ「近未来デザイン」を学びました。近未来デザインは、次の3つの問いで事業を組み立てる考え方です。</p>
+  <ul>
+    <li><b>いずれ</b>：「〇〇という社会が来る」（技術や社会の変化の先にある未来）</li>
+    <li><b>でも</b>：「今はまだ△△だ」（制度・文化・現場のどこかが動いていない）</li>
+    <li><b>だから</b>：「今は□□をつくる」（誰に、何を届けるか）</li>
+  </ul>
+  <p>第2回で掘り下げたのは、その真ん中にある「でも」です。その課題はなぜ今も残っているのか。そして、なぜ今なら解けるのか。歴史と社会の構造から、その答えを探しにいく回です。</p>
+  <p>前半は、参加者5名による宿題の発表と相互フィードバック。後半は、CMV代表取締役の青木武士による講義です。初回の緊張がほどけ、参加者どうしの質問が次々と飛び交う、熱のこもった2時間となりました。</p>
+
+  <h2>互いの事業を、もっと良くするために——宿題発表と相互フィードバック</h2>
+
+  <figure class="a-img"><img src="../img/news/2-2.jpg" alt="宿題発表を行う参加者"></figure>
+
+  <p>前回の宿題は3つ。タックルする課題を一文で表すこと、顧客ヒアリングを行うこと、近未来デザインの3つの問いに答えることです。前半は、その成果を持ち寄り、互いの事業をより良くするために意見を出し合う時間となりました。ここでは、今回のテーマにつながるやりとりを紹介します。</p>
+  <p>保育の現場に挑む参加者は、園長や現役保育士へのヒアリングをもとに、「管理職が保育士の気づきや本音を捉え、保育の質の向上と離職防止につなげる」という課題を示しました。発表者が「一文にまとめるほど抽象的になっていく」と苦戦を振り返ると、青木は「つくりたい世界と、足元でタックルする課題は、必ずしも同じではない。最初からそこをクリアにできている人はまずいない」と応じました。近未来デザインの「でも（今はまだ△△だ）」に書くのは、起きている事象ではなく、それがなぜ起きているのかという障壁。この日の講義の核心につながる気づきが、最初の発表から生まれました。</p>
+  <p>五感に働きかけるケアデバイスを開発する参加者は、目の前の事業と描きたい未来をどうつなぐかを、率直に場へ投げかけました。青木は「SINIC理論にとらわれなくていい。技術が広がったとき、どんな社会になるはずかを自分の言葉で置いてみて」と問いかけます。そこから形になった「いずれ（〇〇という社会が来る）」は、「空間が一人ひとりの心と体の状態に寄り添って変わり、人が無理をする前に回復できる社会」。HRI代表取締役社長の立石郁雄は「とてもSINIC的。この&#8216;いずれ&#8217;を克明に描けば、&#8216;でも&#8217;と&#8216;だから&#8217;がぐっとシャープになる」と応じました。目指す未来を具体的に描くほど、今それを阻んでいる壁と、今つくるべきものがはっきりする、ということです。さらに青木は、ヘルスケア投資の現場の視点から、例えば終末期のケア病棟のように、この環境を最も必要としている人がいるのではないかと提案。誰に一番届くのかという仮説を立て、ヒアリングで確かめていく道筋が見えてきました。</p>
+  <p>医療機器を開発する参加者は、技術ではなく「経済的なインセンティブのずれ」に壁を見いだしました。いずれ、早期介入が患者にも病院にも社会にも得になる時代が来る。でも今は、早期介入の費用は病院が負い、恩恵は患者と社会が受けている。だから、早期介入の効果を機器で数字に示し、病院にも価値が届く形をつくる。患者・病院・社会の三方よしを目指す構想です。他の参加者からは「描いている未来が端的で、目指す社会がよく分かる」という声が上がる一方、「病院にとっての価値は具体的に何か」「予防が進めば、病院のあり方自体が変わるのでは」「技術が安くなれば、個人が直接使う未来もあるのでは」と、問いが次々に重ねられました。ひとつひとつに答えるなかで、保険点数の取得や、学会・患者団体との連携によって患者の歩み全体を支えるという構想が、より具体的に語られていきました。</p>
+  <p>自分の事業だけでなく、仲間の事業をどうすればもっと良くできるか。参加者同士の問いかけからは、そんな姿勢が伝わってきました。青木も「未来のことは誰も正解を知らない。だからこそ、無邪気にフィードバックし合うこと自体が気づきになる」と語ります。互いの視点を持ち寄るたびに仮説が磨かれていく。そんなプログラムらしい空気が、会場に生まれ始めていました。</p>
+
+  <figure class="a-img"><img src="../img/news/2-3.jpg" alt="マイクを手に発言する参加者"></figure>
+
+  <h2>「その課題は、なぜ今も残っているのか」——ICMで構造の壁を見る</h2>
+  <p>後半は青木の講義へ。最初に紹介されたのは、CMVが投資の現場で使っている「ICM（インパクト・コンテクスト・マッピング）」です。</p>
+  <p>社会課題が残っているのには、必ず理由があります。今の状態が、実は社会にとって合理的だったということもある。そのメカニズムを見ないままでは、議論が空中戦になってしまいます。ICMは、課題が解けずに残っている構造的な壁を特定し、「なぜ今なら壊せるのか（Why Now）」を示すためのフレームワークです。壁は次の3つの層で捉えます。</p>
+
+  <figure class="a-img is-diagram"><img src="../img/news/2-4.png" alt="阻害要因を特定する3つのレイヤー（マクロ・メゾ・ミクロ）の図"></figure>
+
+  <ul>
+    <li><b>マクロ（制度）</b>：法規制や報酬制度、補助金など。「やりたくてもやれない、やっても報われない」壁。</li>
+    <li><b>メゾ（文化）</b>：社会通念や商習慣、業界のパワーバランス。「解決策があっても選ばれない」壁。</li>
+    <li><b>ミクロ（現場）</b>：現場のオペレーションや個人のインセンティブ。「経営としてはいいが、現場では回らない」壁。</li>
+  </ul>
+  <p>例えばメンタルヘルス領域のデジタル治療アプリは、制度上は診療報酬がつくようになっても、文化と現場が変わらず、日本では普及が進んでいません。制度・文化・現場のどこに壁があるのかを、冷静に見極めることが大切です。</p>
+  <p>壁への対峙のし方は、3つしかありません。</p>
+  <ul>
+    <li><b>待つ</b>：制度改定や技術の成熟を待って参入する。資金力のある大企業の王道。</li>
+    <li><b>自ら壊す</b>：実証や学会発表でエビデンスをつくり、壁を溶かしていく。</li>
+    <li><b>手前で稼ぐ</b>：壁の手前で、今成り立つ形をつくる。近未来デザインの「だから（今は□□をつくる）」にあたります。</li>
+  </ul>
+  <p>スタートアップの基本は、「手前で稼ぐ」をやりながら「自ら壊す」を進めること。目指しているのは研究ではなく、今顧客から対価をいただきながら、社会に行動の変化を生むことだからです。未来を描き（いずれ）、壁を見極め（でも）、その手前で今つくるものを決める（だから）。第1回の近未来デザインが、ここで一本の線につながりました。</p>
+  <p>ICMの分析にはAIも使います。ただし、AIの出力はあくまでたたき台。AIと対話して自分で納得し、専門家や現場の人にぶつけて磨き上げる。そのプロセスこそが大切だと強調されました。</p>
+
+  <h3>顧客の解像度を上げ、「売りに行く」ヒアリングへ——TOCCとSPIN</h3>
+  <p>続いて、課題をシャープにするための「Theory of Change Canvas（TOCC）」を紹介。誰の、何を、なぜ解くのか。放置するとどうなるのか。なぜ今なのか。そして競合や代替手段は何か。これらを語れて初めて、課題を一言で言い切れるようになります。</p>
+  <p>「病院」「保育園」という顧客像では、まだぼんやりしています。一方で、絞り込むほど市場は小さくなる。ニーズの強さ、市場規模、提供コストのバランスを見極めることが、社会実装ビジネスの醍醐味だと青木は語ります。競合を考えるときは、その課題をこれまで担ってきたものに目を向けます。FAXがなぜ重宝され、なぜメールに置き換わったのか。その歴史に、ヒントがあります。</p>
+  <p>そして、ヒアリングの型として「SPIN話法」が紹介されました。状況（Situation）→問題（Problem）→示唆（Implication）→解決（Need-payoff）の順に聞いていく、営業を科学する企業で使われている手法です。</p>
+  <ul>
+    <li>「使いたいと思いますか？」とは聞かない。返ってくるのは社交辞令です。</li>
+    <li>「重要だと思いますか？」ではなく、事実を、数で、金額で聞く。</li>
+    <li>解決策を先に話さない。顧客が自分の言葉で課題を語ったとき、初めて「買いたい」が生まれる。</li>
+  </ul>
+  <p>質問の台本をそろえてヒアリングを積み上げれば、それはそのまま比較できるデータベースになります。「インタビューのためのインタビューをしない。一番有効なのは、プロダクトを売りに行って、買うと言ってもらえるかどうか」。第1回のグラウンドルール「顧客に会いに行く」が、具体的な方法になった瞬間でした。</p>
+
+  <h2>「思考の深さが、まだ足りない」——手応えと、次への意欲</h2>
+  <p>講義のあとは、一人ずつこの日の感想を共有しました。</p>
+  <p>「思考の深さが圧倒的に足りていなかった。今日教わったことで考えを深めるだけでも、解像度が上がりそう」。「競合を歴史から考える視点が新鮮だった」。悩みながらも、どの参加者の言葉にも、自分の事業にすぐ持ち帰れる手応えがにじんでいました。</p>
+  <p>ある参加者からは、こんな問いも。「SINIC理論では、技術が社会を動かす。では、技術の変化はマクロ・メゾ・ミクロのどこに入るのか」。青木は「構造が変わるきっかけは、必ず技術から生まれる。だからこそ、今その技術がどの壁を壊そうとしているかを見る」と応じました。</p>
+  <p>立石は、オムロンのATMの例で補足しました。技術がいつ普及するかは比較的見通しやすい。一方、「現金が大事」という価値観がいつ変わるかは読めない。だから、見えるものはちゃんと見て、見えないものはいったん置いておく。そのうえで、将来につながるように事業を設計する。「目の前の問題に執着すると、社会全体が見えなくなる。鵜の目鷹の目の両方が必要です」。さらに、未来・壁・今つくるものをつなぐ近未来デザインは「とても大事」とも語りました。</p>
+
+  <figure class="a-img"><img src="../img/news/2-5.jpg" alt="第2回の会場全体の様子"></figure>
+
+  <h2>未来を描く回から、壁を見据える回へ。そして次は、先人の経験に学ぶ</h2>
+  <p>12月8日の第3回には、SINIC理論を土台に技術開発に取り組んできたオムロンの技術者をゲストに迎えます。卓球ロボット「フォルフェウス」やヘルスケア、ファクトリーオートメーション領域での開発に携わってきた方です。「うまくいった話より、失敗の中にヒントがある」と立石。未来から事業をつくってきた先人の経験に、参加者も運営メンバーも今から期待を高めています。</p>
+  <p>未来を描いた第1回から、未来と今のあいだにある壁を見つめた第2回へ。参加者の問いはより具体的になり、互いへのツッコミにも遠慮がなくなってきました。</p>
+  <p>未来は、誰かが用意してくれるものではありません。そして、壁もまた、誰かが壊してくれるものではありません。どこに壁があり、どこから登るのか。それを自分で選び取ることが、社会実装への第一歩です。</p>
+  <p><b>SFTiPの4か月間も、いよいよ加速してきました。</b></p>
+  <p>5名の挑戦者がこれからどんな壁に向き合い、どう乗り越えていくのか。その過程も、引き続きお届けしていきます。</p>
+
+  <div class="a-note">
+    <b>SINIC未来技術実装プログラム（SFTiP）</b><br>
+    主催：株式会社ヒューマンルネッサンス研究所（HRI）／株式会社キャピタルメディカ・ベンチャーズ（CMV）<br>
+    期間：2026年11月〜2027年3月（全6回＋Demoday）<br>
+    公式サイト：<a href="https://sftip.vc-cmv.com/">https://sftip.vc-cmv.com/</a>
+  </div>
+</main>
+
+<div class="a-cta"><a href="../">SFTiP 公式サイトトップへ →</a></div>
+
+<footer>
+  © 2026 SFTiP — SINIC Future Technology implementation Program<br>
+  運営：株式会社ヒューマンルネッサンス研究所（HRI）／株式会社キャピタルメディカ・ベンチャーズ（CMV）
+</footer>
+
+</body>
+</html>
