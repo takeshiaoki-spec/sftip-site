@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Q2R2PJTXJ9"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-Q2R2PJTXJ9');
+</script>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>「どんな社会に変えたいか」から、プロダクトは生まれる——SFTiP第3回開催レポート｜SFTiP</title>
+<meta name="description" content="2026年12月8日、SINIC未来技術実装プログラム（SFTiP）の第3回を開催。ゲストはオムロンの土屋直樹さん。SINIC理論を土台に未来からプロダクトを生み出してきた先人の実践を、成功も失敗も含めて伺いました。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Zen+Kaku+Gothic+New:wght@700;900&family=Archivo:wght@600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --blue:#1e64ae;
+  --cyan:#1e9ad6;
+  --green:#3aa64d;
+  --navy:#1a2a4a;
+  --ink:#22334d;
+  --paper:#ffffff;
+  --mist:#f3f7fb;
+  --sand:#fdfbf5;
+  --radius:22px;
+  --shadow:0 12px 34px rgba(11,58,94,.10);
+  --font-head:'Zen Kaku Gothic New','Noto Sans JP',sans-serif;
+  --font-body:'Noto Sans JP',sans-serif;
+  --font-en:'Archivo','Noto Sans JP',sans-serif;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:var(--font-body);color:var(--ink);background:var(--paper);line-height:1.9;font-size:16px;-webkit-font-smoothing:antialiased;}
+img{max-width:100%;display:block;}
+a{color:var(--blue);}
+
+/* header */
+.site-head{position:sticky;top:0;z-index:100;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid #e4ecf4;}
+.site-head .inner{max-width:1080px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;justify-content:space-between;}
+.brand{font-family:var(--font-en);font-weight:800;font-size:22px;letter-spacing:.04em;color:var(--navy);text-decoration:none;display:flex;align-items:baseline;gap:10px;}
+.brand small{font-family:var(--font-body);font-weight:500;font-size:11px;color:#5b7390;letter-spacing:.02em;}
+.back-link{font-size:13px;font-weight:700;color:var(--blue);text-decoration:none;border:1.5px solid #cfe0ef;border-radius:999px;padding:8px 18px;transition:.2s;}
+.back-link:hover{background:var(--mist);}
+
+/* article */
+.article{max-width:860px;margin:0 auto;padding:56px 24px 40px;}
+.a-meta{display:flex;align-items:center;gap:12px;margin-bottom:18px;}
+.a-date{font-family:var(--font-en);font-weight:700;font-size:14px;color:#5b7390;letter-spacing:.05em;}
+.a-tag{font-size:12px;font-weight:700;color:#fff;background:linear-gradient(90deg,var(--blue),var(--green));border-radius:999px;padding:4px 14px;}
+h1{font-family:var(--font-head);font-weight:900;font-size:clamp(24px,4vw,34px);line-height:1.5;color:var(--navy);margin-bottom:10px;}
+.a-sub{font-size:15px;font-weight:700;color:#5b7390;margin-bottom:28px;}
+.a-hero{border-radius:var(--radius);box-shadow:var(--shadow);margin:0 0 40px;overflow:hidden;}
+.a-hero img{width:100%;}
+.article p{margin:0 0 1.4em;}
+.article ul{margin:0 0 1.4em;padding-left:1.5em;}
+.article li{margin-bottom:.55em;}
+.article h2{font-family:var(--font-head);font-weight:900;font-size:clamp(19px,2.6vw,24px);line-height:1.6;color:var(--navy);margin:52px 0 18px;padding-left:16px;border-left:5px solid;border-image:linear-gradient(180deg,var(--cyan),var(--green)) 1;}
+.article h3{font-family:var(--font-head);font-weight:700;font-size:17px;color:var(--blue);margin:36px 0 12px;}
+.a-img{border-radius:var(--radius);box-shadow:var(--shadow);margin:28px 0 36px;overflow:hidden;}
+.a-img img{width:100%;}
+.a-img.is-diagram{background:#fff;border:1px solid #e4ecf4;padding:18px;}
+.a-img figcaption{font-size:8px;color:#93a3b5;line-height:1.6;padding:8px 4px 0;}
+.a-quote{background:var(--mist);border-left:5px solid var(--cyan);border-radius:0 14px 14px 0;padding:18px 22px;margin:26px 0;font-weight:700;color:var(--navy);}
+.a-note{background:var(--sand);border:1px solid #efe8d5;border-radius:14px;padding:20px 24px;margin:44px 0 0;font-size:14px;line-height:2;}
+.a-note b{color:var(--navy);}
+
+/* cta */
+.a-cta{max-width:860px;margin:30px auto 70px;padding:0 24px;text-align:center;}
+.a-cta a{display:inline-block;font-weight:700;color:#fff;background:linear-gradient(90deg,var(--blue),var(--green));border-radius:999px;padding:14px 38px;text-decoration:none;box-shadow:var(--shadow);transition:.2s;}
+.a-cta a:hover{opacity:.9;transform:translateY(-2px);}
+
+/* footer */
+footer{background:var(--navy);color:#b9c9dd;text-align:center;padding:34px 24px;font-size:13px;}
+footer a{color:#cfe3f5;}
+@media (max-width:700px){
+  .article{padding-top:36px;}
+  .brand small{display:none;}
+}
+</style>
+</head>
+<body>
+
+<header class="site-head">
+  <div class="inner">
+    <a class="brand" href="../">SFTiP <small>SINIC未来技術実装プログラム</small></a>
+    <a class="back-link" href="../#news">← サイトトップへ</a>
+  </div>
+</header>
+
+<main class="article">
+  <div class="a-meta"><span class="a-date">2026.12.10</span><span class="a-tag">開催レポート</span></div>
+  <h1>「どんな社会に変えたいか」から、プロダクトは生まれる</h1>
+  <p class="a-sub">——SFTiP第3回開催レポート——</p>
+
+  <figure class="a-hero"><img src="../img/news/3-1.jpg" alt="スクリーンの前で講演するオムロン・土屋直樹さん"></figure>
+
+  <p>2026年12月8日、「SINIC未来技術実装プログラム（SFTiP）」の第3回が開催されました。テーマは「プロダクト開発と社会実装」です。</p>
+  <p>この日のスペシャルゲストは、オムロン株式会社 ストラテジックR&amp;D本部 デジタルソリューションセンタ長の土屋直樹さん。内臓脂肪計や睡眠計、家庭の血圧データをつなぐサービスなど、オムロンで数々の新規事業に挑んできた技術者です。SINIC理論を土台に、未来の社会からプロダクトを生み出してきた「先人」の実践を、成功だけでなく失敗も含めて語っていただきました。</p>
+  <p>第1回で未来の社会を描き、第2回で未来と今のあいだにある壁を見つめてきた参加者たち。第3回は、いよいよ自分たちの技術をどんなプロダクトに仕立て、社会に届けていくのかを考える回です。</p>
+
+  <h2>講演の前に——宿題の共有と、互いへの問い</h2>
+  <p>講演に先立つ前半は、参加者による宿題の共有です。前回学んだICM（課題が今も残っている理由を、マクロ＝制度、メゾ＝文化・慣習、ミクロ＝現場や個人のインセンティブの3層で整理する手法）で構造的な壁を分析。SPIN（状況→問題→示唆→解決の順に聞くヒアリング手法）で顧客の声を集めてきました。そのうえで、近未来デザインシートを更新しています。近未来デザインとは、「いずれ（〇〇という社会が来る）、でも（今はまだ△△だ）、だから（今は□□をつくる）」の3つの問いで、未来と今をつなぐ考え方です。</p>
+  <p>人と組織の課題に取り組む参加者は、配属が能力や「何となく」で決まり、内面の特性が考慮されにくいという文化の壁を分析した結果を発表しました。CMV代表取締役の青木武士は「今のやり方は、かつては合理的だったのかもしれない。なぜそれが合理的だったのかを明らかにすることが、次の一歩になる」と応じました。発表者からは「SPINで聞くと、何を聞くべきかが整理され、会話がそれてもすぐ気づける」という手応えも語られました。</p>
+  <p>医療機器を開発する参加者は、まず既存の確定診断を置き換える機器をつくり、学会や保険収載を通じて壁を溶かしていく道筋を描きました。青木からは「既存の方法に代わり、新しく保険点数が取れるのは、アウトカム（患者にもたらす成果）があるから。それをどう示すかにクリアに答えられると強い」というコメントがありました。</p>
+
+  <figure class="a-img"><img src="../img/news/3-2.jpg" alt="宿題の共有と相互フィードバックの様子"></figure>
+
+  <h3>「流れるもの」に事業を見る——立石が語るオムロンの歩み</h3>
+  <p>宿題の共有を受けて、HRI代表取締役社長の立石郁雄がコメントしました。「どの発表も、未来の『いずれ』が理想像で止まりがち。10年後に組織や制度、文化、個人の意識がどうなっているかまで描くと、マクロ・メゾ・ミクロにも動きが出てくる。時代の流れに乗ったソリューションは、長生きするし、自然と広がっていく」。</p>
+  <p>さらに、オムロンが社会の変化を先読みして事業をつくってきた歩みを紹介。自動改札機やATMなどの社会システム事業、家庭で健康を見守る市場は、いずれも未来の社会の姿から生まれたものです。創業者の立石一真には、「流れるもの」が全てビジネスに見えていたといいます。人の流れから自動改札機、車の流れから交通管制システム、血液の流れから血圧計。「どんな目で社会を見るか。それぞれが生きてきた中で培った視点で未来を見ると、ユニークな事業になる」。</p>
+
+  <figure class="a-img is-diagram"><img src="../img/news/3-3.png" alt="SINICを進んできたオムロン事業領域と次のマーケットの可能性を示す図"></figure>
+
+  <h2>「行ったり来たり」が、最後までやり切る力になる——土屋直樹さんの講演</h2>
+  <p>土屋さんは2001年にオムロンへ入社。以来、主力製品ではなく、完全新規の商品開発や新サービス、事業の立て直しに携わり続けてきました。</p>
+  <p>講演の軸になったのは、当日の新幹線でまとめたという一枚の図です。根幹にSINIC理論と創業者の理念を置き、「どういう社会に変えたいのか」「その中で自社はどんな役割を果たすのか」を、高い解像度で何度も書き換える。すると、支えてくれる人やパートナーが見え、価値の届け方の選択肢が広がり、最後に商品のアイデアが生まれる。「社会像と商品のあいだを行ったり来たりする。それがSINIC理論を社会の中で実践することでした」。</p>
+
+  <figure class="a-img"><img src="../img/news/3-4.jpg" alt="講演する土屋直樹さんとスクリーンに映る経歴スライド"></figure>
+
+  <h3>未来の医療から逆算し、技術を積み上げる</h3>
+  <p>ヘルスケア事業では、この社会像を描くのに約半年をかけました。病気になってから治療する仕組みは、いずれ立ち行かなくなる。医師との議論も重ね、将来の医療から見て「人の体をどう測るべきか」を、他社の技術も含めて一枚の「海図」に整理しました。これが、何を開発し、誰と組むかのよりどころになったといいます。</p>
+  <p>その一つが内臓脂肪計です。体組成計と同じ原理（体に微弱な電気を流し、抵抗から脂肪の量を推定する）を積み上げ、おなか周りの脂肪を測れるようにしました。医療での計測値との相関は0.9近くに達し、国からも高い評価を受けたといいます。突破の鍵は、KOL（その分野で大きな影響力を持つ医師）との連携。予防を広げるには医療機関がきっかけになることが重要だと考え、あえて医療機器として世に出しました。</p>
+  <p>さらに、保険点数（診療報酬）は治療効果が示されないとつかないため、セルフケア（自己負担）の枠で新しい市場をつくる道も選びました。睡眠計は災害時にがれきの下の人の呼吸を検知する防災技術から、塩分とカリウムのバランスを測るナトカリ計は川の水質センサーから生まれています。周辺や「飛び地」の技術を組み合わせる、SINIC理論の考え方そのものです。</p>
+
+  <h3>失敗から学んだ、お金の流れと現場の現実</h3>
+  <p>機器のデータを通信で集めるサービス「ウェルネスリンク」では、ユーザ数が増え、機器の売上も伸びる一方で、サービスやアプリケーションの開発・維持コストも大きくなる構造的な課題に直面しました。「餅は餅屋」と、通信インフラに強いドコモとの合弁会社へ移行し、事業を続けられる形をつくったといいます。</p>
+  <p>さらに、家庭で測った血圧を医師が確認できるサービスは、費用を患者が負担する形になりました。しかし患者にとっての価値は、医師がデータを見てくれて初めて生まれます。医療現場の診療に新たなオペレーションを組み込むことが難しい中、広がりは一部の病院やクリニックにとどまりました。近未来デザインでいう「でも（今はまだ△△だ）」、つまり制度と現場の壁を、身をもって経験した事例です。</p>
+  <p>それでも、大規模かつ長期的に蓄積された家庭血圧データからは、気温の変化で血圧がどれだけ上下するかが、世界で初めて定量的に示されました。普段は正常でも、冬場には高血圧になる人がいることも見えてきたのです。現在挑んでいるFA（ファクトリーオートメーション）の領域でも、「オムロンだから提供できる価値は何か」を探し続けているといいます。言葉で伝わらない価値は、体感できるデモで示す。生産ラインで不良が生まれるメカニズムを、データから自動で構造化する技術もその一つです。</p>
+  <div class="a-quote">「社会像、役割、届け方、商品のあいだを行ったり来たりする。遠回りに見えて、それが最後までやり切るための道なんです」</div>
+
+  <h2>「困らせるぐらい質問しよう」——土屋さんとの対話</h2>
+  <p>講演前には「ただ聞くだけではもったいない。困らせるぐらい質問しよう」という呼びかけもありました。その言葉どおり、講演後は参加者から質問が相次ぎました。</p>
+
+  <figure class="a-img"><img src="../img/news/3-5.jpg" alt="参加者の質問に答える土屋直樹さん"></figure>
+
+  <p><b>Q. 製造現場のデータ活用で、エッジ（現場の機器側）で扱うデータと、上位のシステムで必要なデータにはどんなギャップがありますか？</b></p>
+  <p>製造業に挑む参加者からの質問です。土屋さんは「現場の機器はミリ秒単位の膨大なデータを取るが、上位のシステムではその多くが意味を持たない。大事なのは、今この瞬間に起きていることをどうラインにフィードバックするか」と回答。そのうえで、「通信の速度や安定性などを担保できれば、機能を現場の機器に置く必然性はなくなる可能性がある。ただ、センサーだけは対象に接していなければ測れない」と、今後の変化の見通しも語りました。</p>
+  <p><b>Q. たくさんの選択肢から、どう選び、何を捨ててきたのですか？</b></p>
+  <p>土屋さんは「頭で考えて捨てることは、あまりしていない。実際にやってみて、捨てていく」と答えました。</p>
+  <p><b>Q. すでに商品を持っている人は、どう考えればいいでしょうか？</b></p>
+  <p>土屋さんは「商品の手触り感を持っていることは強み。具体的な商品をイメージできないと、そもそも発想が出てこない」と回答。一方で、「今の商品を軸に考えがちになる。自分たちが持っているものや、横にある技術も使える前提で世界観を広げる。それは意識しないとできない」と付け加えました。</p>
+  <p><b>Q. 未来の社会像は、最初からきれいに描けていたのですか？</b></p>
+  <p>人と組織の課題に取り組む参加者からの質問に、土屋さんは「最初からきれいに描けていたわけではない」と答えます。事業を走らせ、さまざまな声が集まる中で捉え直していく。「自分たちは最適化を後押ししてきたんだ」と気づき、では次の自律社会とはどういう状態かと仮説を立てる。そこから必要な機能が見えてくる。「最初から百点の絵を描くのは無理です」。</p>
+
+  <h3>家庭血圧が「当たり前」になるまでの長い道のり</h3>
+  <p>対話の最後に語られたのが、家庭用血圧計の歴史です。家庭で血圧を測るという考え方すらなかった時代から、オムロンは商品を届け続けてきました。転機は、東北大学の研究で、地域の住民の家庭血圧を大規模に測定したことでした。家庭血圧と脳卒中などの関係が立証され、エビデンスが生まれたのです。その後も臨床研究を長く支え続け、医師が参照するガイドラインで家庭血圧の測定が推奨されるまでには、長い年月がかかりました。</p>
+  <p>研究が始まったのは1960年代後半。本格的に事業化したのは1980年代半ばで、黒字化したのは最適化社会の始まりと重なる2005年前後だといいます。時代の流れを捉え、長い時間をかけて市場を育ててきたからこそ、今の事業がある。未来から逆算して事業をつくることの重みと可能性を、参加者全員が実感する時間となりました。</p>
+
+  <h2>未来を描き、壁を見据え、そして登り方を描くへ</h2>
+  <p>講演後も土屋さんには懇親会までご一緒いただき、語り尽くせなかった質問や対話が続きました。成功も失敗も含め、未来から事業をつくってきた先人の生の経験は、参加者にとってこれ以上ない教材になりました。</p>
+  <p>次回の第4回は12月22日。テーマは「登り方（シナリオ）をどう紡ぐか」です。これまでは目の前の顧客の課題に向き合ってきました。次回は改めて、未来へ向けて事業をどう育てていくかを描きます。第1回に参加者が書いた「自分の技術が社会実装された10年後の社会」も、いよいよ見返すことになります。顧客へのヒアリングも、引き続き積み重ねていきます。</p>
+  <p>未来は、誰かが用意してくれるものではありません。どんな社会に変えたいのかを何度も描き直し、行ったり来たりしながら形にしていくものです。土屋さんの歩みは、そのことを力強く示してくれました。</p>
+  <p><b>SFTiPの4か月間も、いよいよ折り返し地点。</b></p>
+  <p>先人の足跡に触れた5名の挑戦者が、ここからどんな登り方を描いていくのか。その過程も、引き続きお届けしていきます。</p>
+
+  <div class="a-note">
+    <b>SINIC未来技術実装プログラム（SFTiP）</b><br>
+    主催：株式会社ヒューマンルネッサンス研究所（HRI）／株式会社キャピタルメディカ・ベンチャーズ（CMV）<br>
+    期間：2026年11月〜2027年3月（全6回＋Demoday）<br>
+    公式サイト：<a href="https://sftip.vc-cmv.com/">https://sftip.vc-cmv.com/</a>
+  </div>
+</main>
+
+<div class="a-cta"><a href="../">SFTiP 公式サイトトップへ →</a></div>
+
+<footer>
+  © 2026 SFTiP — SINIC Future Technology implementation Program<br>
+  運営：株式会社ヒューマンルネッサンス研究所（HRI）／株式会社キャピタルメディカ・ベンチャーズ（CMV）
+</footer>
+
+</body>
+</html>
